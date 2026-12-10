@@ -2,7 +2,7 @@ name: Daily design jobs
 
 on:
   schedule:
-    - cron: "30 6 * * *"
+    - cron: "55 10 * * *"
   workflow_dispatch:
 
 permissions:
