@@ -2,37 +2,37 @@
  "jobs": {
   "15049-0af4705fd88383a8-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "Grafikdesigner (m/w/d) – Kreativdesign & KI"
   },
   "15049-0068185311-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "Grafikdesigner (m/w/d) – Kreativdesign & KI"
   },
   "10001-1003937041-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "(Associate) Design Specialist (m/f/d)"
   },
   "10001-1004105415-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "Mediengestalter Digital und Print (m/w/d), Schwerpunkt Print/Druckvorstufe"
   },
   "10001-1003930600-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "Junior Mediengestalter – Druck- & Produktionsvorbereitung Textil - in Festanstellung (M/W/D)"
   },
   "18989-984544989-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "Mediengestalter Bild & Ton (w/m/d)"
   },
   "10000-1208164531-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "Mediengestalter\\*in / Digitale Medien & Marketing (m/w/d)"
   },
   "10001-1003984527-S": {
@@ -42,7 +42,7 @@
   },
   "12514-202610rugmmds01-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "Mediengestalter Digital & Print / Marketing Content Creator (m/w/d)"
   },
   "10001-1003844316-S": {
@@ -52,18 +52,23 @@
   },
   "13635-4425e093_JB5318322-S": {
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "(Junior) Grafikdesigner (w/m/d)"
   },
   "13635-7ac4ef7e_JB5313061-S": {
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "Grafikdesigner / Kommunikationsdesigner (m/w/d)"
   },
   "13635-b50c323f_JB5308320-S": {
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "titel": "Senior Designer (all genders) – Public Sector, Health or Energy"
+  },
+  "14225-f9f87f38e356360a-S": {
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "titel": "Mediengestalter - Marketing (m/w/d)"
   }
  },
  "runs": [
@@ -121,6 +126,11 @@
    "date": "2026-12-09",
    "found": 11,
    "new": 0
+  },
+  {
+   "date": "2026-12-10",
+   "found": 12,
+   "new": 1
   }
  ]
 }

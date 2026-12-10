@@ -1,6 +1,12 @@
-# Grafik-Jobs Radar – 2026-12-09
+# Grafik-Jobs Radar – 2026-12-10
 
-**0 neu · 11 aktiv** · 30 km um Sulzbach am Taunus
+**1 neu · 12 aktiv** · 30 km um Sulzbach am Taunus
+
+## Neu heute
+
+| Titel | Firma | Ort | Entfernung | Veröffentlicht |
+|---|---|---|---|---|
+| [Mediengestalter - Marketing (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-f9f87f38e356360a-S) | P&I Personal & Informatik AG | Wiesbaden | 19 km | 2026-12-10 |
 
 ## Alle aktiven Stellen
 
@@ -14,6 +20,7 @@
 | [Mediengestalter Digital und Print (m/w/d), Schwerpunkt Print/Druckvorstufe](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004105415-S) | datagraphis GmbH | Wiesbaden | 15 km | 2026-12-03 |
 | [Grafikdesigner (m/w/d) – Kreativdesign & KI](https://www.arbeitsagentur.de/jobsuche/jobdetail/15049-0068185311-S) | RTO GmbH | Frankfurt am Main | 16 km | 2026-10-19 |
 | [Mediengestalter Digital & Print / Marketing Content Creator (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12514-202610rugmmds01-S) | RUG SEMIN GmbH | Langen (Hessen) | 18 km | 2026-10-30 |
+| [Mediengestalter - Marketing (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/14225-f9f87f38e356360a-S) | P&I Personal & Informatik AG | Wiesbaden | 19 km | 2026-12-10 |
 | [Senior Designer (all genders) – Public Sector, Health or Energy](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-b50c323f_JB5308320-S) | ]init[ AG | Mainz am Rhein | 23 km | 2026-12-08 |
 | [Mediengestalter\*in / Digitale Medien & Marketing (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208164531-S) | Derix Glasstudios GmbH & Co. KG | Taunusstein | 27 km | 2026-10-05 |
 | [Junior Mediengestalter – Druck- & Produktionsvorbereitung Textil - in Festanstellung (M/W/D)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003930600-S) | Fidu Brands GmbH | Darmstadt | 30 km | 2026-10-29 |
