@@ -19,13 +19,17 @@ API_KEY = "jobboerse-jobsuche"
 DETAIL_URL = "https://www.arbeitsagentur.de/jobsuche/jobdetail/"
 
 CENTER = "Sulzbach (Taunus)"
-RADIUS_KM = 30
+RADIUS_KM = 40
 KEYWORDS = [
     "Grafikdesigner",
     "Mediengestalter",
     "Art Director",
     "Kommunikationsdesigner",
-    "Grafiker",
+"Grafiker",
+  "kommissionierung"
+    "Küchenhilfe",
+    "Lagerhelfer",
+    "Lagermitarbeiter",
 ]
 MAX_PAGES = 6
 PAGE_SIZE = 50
