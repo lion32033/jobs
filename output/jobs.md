@@ -1,12 +1,6 @@
-# Grafik-Jobs Radar – 2026-12-11
+# Grafik-Jobs Radar – 2026-12-12
 
-**1 neu · 12 aktiv** · 30 km um Sulzbach am Taunus
-
-## Neu heute
-
-| Titel | Firma | Ort | Entfernung | Veröffentlicht |
-|---|---|---|---|---|
-| [Designer (m/w/d) Brand & Communications,Hamburg,Rostock,Hanno...](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2396717-S) | IBB Institut für Berufliche Bildung GmbH | Frankfurt am Main | 10 km | 2026-12-11 |
+**0 neu · 12 aktiv** · 30 km um Sulzbach am Taunus
 
 ## Alle aktiven Stellen
 
