@@ -51,7 +51,7 @@ footer { max-width:1100px; margin:26px auto 30px; padding:0 16px; color:var(--mu
 <select id="city"><option value="">Alle Orte</option><option value="Bad Homburg vor der Höhe">Bad Homburg vor der Höhe</option><option value="Darmstadt">Darmstadt</option><option value="Frankfurt am Main">Frankfurt am Main</option><option value="Langen (Hessen)">Langen (Hessen)</option><option value="Mainz am Rhein">Mainz am Rhein</option><option value="Taunusstein">Taunusstein</option><option value="Wiesbaden">Wiesbaden</option></select>
 </div>
 <main>
-<h2>Neu heute (2026-12-13)</h2>
+<h2>Neu heute (2026-12-14)</h2>
 <p class="note">Heute keine neuen Stellen in deinem Suchradius. Die aktiven Stellen siehst du unten.</p>
 <h2>Alle aktiven Stellen</h2>
 <p class="count" id="count"></p>
@@ -71,7 +71,7 @@ footer { max-width:1100px; margin:26px auto 30px; padding:0 16px; color:var(--mu
 <tr data-city="Darmstadt" data-text="junior mediengestalter – druck- &amp; produktionsvorbereitung textil - in festanstellung (m/w/d) fidu brands gmbh darmstadt mediengestalter/in - digital-/printmedien - medientechnik mediengestalter/in digital und print - gestaltung und technik mediengestalter/in digital und print - projektmanagement"><td class="t"><a href="https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003930600-S" target="_blank" rel="noopener">Junior Mediengestalter – Druck- &amp; Produktionsvorbereitung Textil - in Festanstellung (M/W/D)</a> <div class="sub">Mediengestalter/in - Digital-/Printmedien - Medientechnik</div><span class="tag">Vollzeit</span></td><td>Fidu Brands GmbH</td><td>64293 Darmstadt</td><td class="km">30 km</td><td class="pub">2026-10-29</td></tr></tbody>
 </table>
 </main>
-<footer>Quelle: Bundesagentur für Arbeit (Jobbörse) · Entfernung = Luftlinie vom Suchzentrum Sulzbach (Taunus) · Datenstand 2026-12-13 · Eine Stelle ausblenden oder melden: direkt über den Job-Link.</footer>
+<footer>Quelle: Bundesagentur für Arbeit (Jobbörse) · Entfernung = Luftlinie vom Suchzentrum Sulzbach (Taunus) · Datenstand 2026-12-14 · Eine Stelle ausblenden oder melden: direkt über den Job-Link.</footer>
 <script>
 const q=document.getElementById('q'),c=document.getElementById('city'),rows=[...document.querySelectorAll('#all tbody tr')],cnt=document.getElementById('count');
 function apply(){const t=q.value.trim().toLowerCase();let n=0;for(const r of rows){const ok=(!t||r.dataset.text.includes(t))&&(!c.value||r.dataset.city===c.value);r.style.display=ok?'':'none';if(ok)n++;}cnt.textContent=n+' von '+rows.length+' Stellen angezeigt';}
