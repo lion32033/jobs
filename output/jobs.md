@@ -1,6 +1,6 @@
-# Grafik-Jobs Radar – 2026-12-16
+# Grafik-Jobs Radar – 2026-12-17
 
-**0 neu · 12 aktiv** · 30 km um Sulzbach am Taunus
+**0 neu · 10 aktiv** · 30 km um Sulzbach am Taunus
 
 ## Alle aktiven Stellen
 
@@ -10,8 +10,6 @@
 | [Editorial Designer – Fokus Magazin & Print (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003552468-S) | Kresse & Discher GmbH | Eschborn, Taunus | 3 km | 2026-08-17 |
 | [(Associate) Design Specialist (m/f/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003937041-S) | Nintendo of Europe SE | Frankfurt am Main | 9 km | 2026-10-30 |
 | [Mediengestalter Bild & Ton (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984544989-S) | PricewaterhouseCoopers GmbH WPG | Frankfurt am Main | 9 km | 2026-11-18 |
-| [(Junior) Grafikdesigner (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-4425e093_JB5318322-S) | Manos Holding AG | Frankfurt am Main | 10 km | 2026-12-08 |
-| [Designer (m/w/d) Brand & Communications,Hamburg,Rostock,Hanno...](https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2396717-S) | IBB Institut für Berufliche Bildung GmbH | Frankfurt am Main | 10 km | 2026-12-11 |
 | [Grafikdesigner / Kommunikationsdesigner (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-7ac4ef7e_JB5313061-S) | KI Group | Bad Homburg vor der Höhe | 14 km | 2026-12-08 |
 | [Mediengestalter Digital und Print (m/w/d), Schwerpunkt Print/Druckvorstufe](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004105415-S) | datagraphis GmbH | Wiesbaden | 15 km | 2026-12-03 |
 | [Grafikdesigner (m/w/d) – Kreativdesign & KI](https://www.arbeitsagentur.de/jobsuche/jobdetail/15049-0068185311-S) | RTO GmbH | Frankfurt am Main | 16 km | 2026-10-19 |
