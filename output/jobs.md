@@ -1,4 +1,4 @@
-# Grafik-Jobs Radar – 2026-12-18
+# Grafik-Jobs Radar – 2026-12-19
 
 **0 neu · 9 aktiv** · 30 km um Sulzbach am Taunus
 
