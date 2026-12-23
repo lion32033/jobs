@@ -1,6 +1,6 @@
-# Grafik-Jobs Radar – 2026-12-22
+# Grafik-Jobs Radar – 2026-12-23
 
-**0 neu · 9 aktiv** · 30 km um Sulzbach am Taunus
+**0 neu · 8 aktiv** · 30 km um Sulzbach am Taunus
 
 ## Alle aktiven Stellen
 
@@ -13,5 +13,4 @@
 | [Grafikdesigner / Kommunikationsdesigner (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-7ac4ef7e_JB5313061-S) | KI Group | Bad Homburg vor der Höhe | 14 km | 2026-12-08 |
 | [Mediengestalter Digital und Print (m/w/d), Schwerpunkt Print/Druckvorstufe](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004105415-S) | datagraphis GmbH | Wiesbaden | 15 km | 2026-12-03 |
 | [Mediengestalter Digital & Print / Marketing Content Creator (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12514-202610rugmmds01-S) | RUG SEMIN GmbH | Langen (Hessen) | 18 km | 2026-10-30 |
-| [Senior Designer (all genders) – Public Sector, Health or Energy](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-b50c323f_JB5308320-S) | ]init[ AG | Mainz am Rhein | 23 km | 2026-12-08 |
 | [Junior Mediengestalter – Druck- & Produktionsvorbereitung Textil - in Festanstellung (M/W/D)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003930600-S) | Fidu Brands GmbH | Darmstadt | 30 km | 2026-10-29 |
