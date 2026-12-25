@@ -1,12 +1,6 @@
-# Grafik-Jobs Radar – 2026-12-24
+# Grafik-Jobs Radar – 2026-12-25
 
-**1 neu · 9 aktiv** · 30 km um Sulzbach am Taunus
-
-## Neu heute
-
-| Titel | Firma | Ort | Entfernung | Veröffentlicht |
-|---|---|---|---|---|
-| [Media Designer (m/w/d) Elternzeitvertretung bis September 2027](https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f1201j0459612-S) | netgo group GmbH | Frankfurt am Main | 11 km | 2026-12-24 |
+**0 neu · 9 aktiv** · 30 km um Sulzbach am Taunus
 
 ## Alle aktiven Stellen
 

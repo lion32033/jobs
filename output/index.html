@@ -41,7 +41,7 @@ footer { max-width:1100px; margin:26px auto 30px; padding:0 16px; color:var(--mu
 <h1>🎨 Grafik-Jobs Radar</h1>
 <div class="meta">Grafikdesigner · Mediengestalter · Art Director · Kommunikationsdesigner · Grafiker — 30 km um Sulzbach am Taunus (inkl. Frankfurt am Main, Eschborn, Wiesbaden, Darmstadt-Rand)</div>
 <div class="stats">
-<div><b>1</b>neu heute</div>
+<div><b>0</b>neu heute</div>
 <div><b>9</b>aktive Stellen</div>
 <div><b>6</b>Orte</div>
 </div>
@@ -51,8 +51,8 @@ footer { max-width:1100px; margin:26px auto 30px; padding:0 16px; color:var(--mu
 <select id="city"><option value="">Alle Orte</option><option value="Bad Homburg vor der Höhe">Bad Homburg vor der Höhe</option><option value="Darmstadt">Darmstadt</option><option value="Eschborn, Taunus">Eschborn, Taunus</option><option value="Frankfurt am Main">Frankfurt am Main</option><option value="Langen (Hessen)">Langen (Hessen)</option><option value="Wiesbaden">Wiesbaden</option></select>
 </div>
 <main>
-<h2>Neu heute (2026-12-24)</h2>
-<table class="jobs"><thead><tr><th>Titel</th><th>Firma</th><th>Ort</th><th>Entfernung</th><th>Veröffentlicht</th></tr></thead><tbody><tr data-city="Frankfurt am Main" data-text="media designer (m/w/d) elternzeitvertretung bis september 2027 netgo group gmbh frankfurt am main mediengestalter/in digital und print - designkonzeption"><td class="t"><a href="https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f1201j0459612-S" target="_blank" rel="noopener">Media Designer (m/w/d) Elternzeitvertretung bis September 2027</a> <span class="badge">NEU</span><div class="sub">Mediengestalter/in Digital und Print - Designkonzeption</div><span class="tag">Vollzeit</span></td><td>netgo group GmbH</td><td>60311 Frankfurt am Main</td><td class="km">11 km</td><td class="pub">2026-12-24</td></tr></tbody></table>
+<h2>Neu heute (2026-12-25)</h2>
+<p class="note">Heute keine neuen Stellen in deinem Suchradius. Die aktiven Stellen siehst du unten.</p>
 <h2>Alle aktiven Stellen</h2>
 <p class="count" id="count"></p>
 <table class="jobs" id="all">
@@ -68,7 +68,7 @@ footer { max-width:1100px; margin:26px auto 30px; padding:0 16px; color:var(--mu
 <tr data-city="Darmstadt" data-text="junior mediengestalter – druck- &amp; produktionsvorbereitung textil - in festanstellung (m/w/d) fidu brands gmbh darmstadt mediengestalter/in - digital-/printmedien - medientechnik mediengestalter/in digital und print - gestaltung und technik mediengestalter/in digital und print - projektmanagement"><td class="t"><a href="https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003930600-S" target="_blank" rel="noopener">Junior Mediengestalter – Druck- &amp; Produktionsvorbereitung Textil - in Festanstellung (M/W/D)</a> <div class="sub">Mediengestalter/in - Digital-/Printmedien - Medientechnik</div><span class="tag">Vollzeit</span></td><td>Fidu Brands GmbH</td><td>64293 Darmstadt</td><td class="km">30 km</td><td class="pub">2026-10-29</td></tr></tbody>
 </table>
 </main>
-<footer>Quelle: Bundesagentur für Arbeit (Jobbörse) · Entfernung = Luftlinie vom Suchzentrum Sulzbach (Taunus) · Datenstand 2026-12-24 · Eine Stelle ausblenden oder melden: direkt über den Job-Link.</footer>
+<footer>Quelle: Bundesagentur für Arbeit (Jobbörse) · Entfernung = Luftlinie vom Suchzentrum Sulzbach (Taunus) · Datenstand 2026-12-25 · Eine Stelle ausblenden oder melden: direkt über den Job-Link.</footer>
 <script>
 const q=document.getElementById('q'),c=document.getElementById('city'),rows=[...document.querySelectorAll('#all tbody tr')],cnt=document.getElementById('count');
 function apply(){const t=q.value.trim().toLowerCase();let n=0;for(const r of rows){const ok=(!t||r.dataset.text.includes(t))&&(!c.value||r.dataset.city===c.value);r.style.display=ok?'':'none';if(ok)n++;}cnt.textContent=n+' von '+rows.length+' Stellen angezeigt';}
