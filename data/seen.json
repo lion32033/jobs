@@ -12,22 +12,22 @@
   },
   "10001-1003937041-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "titel": "(Associate) Design Specialist (m/f/d)"
   },
   "10001-1004105415-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "titel": "Mediengestalter Digital und Print (m/w/d), Schwerpunkt Print/Druckvorstufe"
   },
   "10001-1003930600-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "titel": "Junior Mediengestalter – Druck- & Produktionsvorbereitung Textil - in Festanstellung (M/W/D)"
   },
   "18989-984544989-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "titel": "Mediengestalter Bild & Ton (w/m/d)"
   },
   "10000-1208164531-S": {
@@ -42,7 +42,7 @@
   },
   "12514-202610rugmmds01-S": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "titel": "Mediengestalter Digital & Print / Marketing Content Creator (m/w/d)"
   },
   "10001-1003844316-S": {
@@ -57,7 +57,7 @@
   },
   "13635-7ac4ef7e_JB5313061-S": {
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "titel": "Grafikdesigner / Kommunikationsdesigner (m/w/d)"
   },
   "13635-b50c323f_JB5308320-S": {
@@ -77,17 +77,17 @@
   },
   "10001-1003552468-S": {
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "titel": "Editorial Designer – Fokus Magazin & Print (m/w/d)"
   },
   "10001-1003352182-S": {
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "titel": "Design Lead (m/w/d) in Offenburg oder Eschborn"
   },
   "12336-a26f1201j0459612-S": {
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "titel": "Media Designer (m/w/d) Elternzeitvertretung bis September 2027"
   }
  },
@@ -234,6 +234,11 @@
   },
   {
    "date": "2026-12-25",
+   "found": 9,
+   "new": 0
+  },
+  {
+   "date": "2026-12-26",
    "found": 9,
    "new": 0
   }
